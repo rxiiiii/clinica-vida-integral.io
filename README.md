@@ -11,4 +11,4 @@
    ```bash
    npm run dev
    ```
-4. Abre en tu navegador la dirección local indicada (por ejemplo `http://localhost:5173`).
+## recordar que esto es solamente un prototipo principal que fue entregado la informacion de TIpo de datos Json son datos falsos al igual que los Medicos.
